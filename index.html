@@ -110,7 +110,7 @@ body {
 		</div>
 
 		<script>
-(function(){var FILES={"index.wasm": {"chunks": ["index.wasm.b64.00.txt", "index.wasm.b64.01.txt", "index.wasm.b64.02.txt", "index.wasm.b64.03.txt", "index.wasm.b64.04.txt", "index.wasm.b64.05.txt", "index.wasm.b64.06.txt"], "size": 38047590}, "index.pck": {"chunks": ["index.pck.b64.00.txt", "index.pck.b64.01.txt", "index.pck.b64.02.txt", "index.pck.b64.03.txt", "index.pck.b64.04.txt"], "size": 7556552}};var origFetch=window.fetch.bind(window);var cache={};
+(function(){var FILES={"index.wasm": {"chunks": ["index.wasm.b64.00.txt", "index.wasm.b64.01.txt", "index.wasm.b64.02.txt", "index.wasm.b64.03.txt", "index.wasm.b64.04.txt", "index.wasm.b64.05.txt", "index.wasm.b64.06.txt"], "size": 38047590}, "index.pck": {"chunks": ["index.pck.b64.00.txt", "index.pck.b64.01.txt", "index.pck.b64.02.txt", "index.pck.b64.03.txt", "index.pck.b64.04.txt"], "size": 7161576}};var origFetch=window.fetch.bind(window);var cache={};
 function load(name){if(!cache[name]){var info=FILES[name];
 cache[name]=Promise.all(info.chunks.map(function(c){return origFetch(c).then(function(r){return r.text();});}))
 .then(function(parts){var bin=atob(parts.join('').replace(/\s/g,''));var bytes=new Uint8Array(bin.length);
